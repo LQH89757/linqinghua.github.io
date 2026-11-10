@@ -1,5 +1,7 @@
 # 🎖 Honors and Awards
-- *2025.06* Graduate Academic Excellence First-Class Scholarship of Fujian University of Technology (Top 1%)
-- *2025.06* Outstanding Postgraduate Graduates of Fujian University of Technology (Ranked First)
-- *2023.12* Graduate Academic Excellence Special Scholarship of Fujian University of Technology (Top 1%)
-- *2022.12* First-Class Freshman Scholarship of Fujian University of Technology (Top 3%)
+- *2026.11* 入选中国科协青年科技人才培育工程博士生专项计划
+- *2026.06* 复旦大学博士生优秀学业奖学金
+- *2025.06* 福建理工大学研究生优秀学业一等奖学金 (Top 1%)
+- *2025.06* 福建理工大学优秀研究生毕业生 (Ranked First)
+- *2023.12* 福建理工大学研究生优秀学业特等奖学金 (Top 1%)
+- *2022.12* 福建理工大学研究生优秀新生奖学金 (Top 3%)
